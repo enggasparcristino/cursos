@@ -362,6 +362,31 @@
   .com-ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;}
   .com-card h3{font-size:1.05rem;line-height:1.25;}
   .com-card p{font-size:0.92rem;color:var(--ink-dim);}
+  /* ecossistema SINA e plataforma SINA Projetos */
+  .eco-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+  @media (max-width:860px){.eco-grid{grid-template-columns:1fr;}}
+  .eco-card{padding:24px 22px;display:flex;flex-direction:column;gap:8px;}
+  .eco-num{font:600 .75rem/1 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--kicker);}
+  .eco-card h3{font-size:1.1rem;line-height:1.25;}
+  .eco-card p{font-size:0.92rem;color:var(--ink-dim);}
+  .eco-card--aqui{box-shadow:var(--lg-brilho),0 0 0 1.5px var(--kicker),var(--lg-sombra);}
+  .eco-card .eco-aqui{align-self:flex-start;font:600 11px/1 var(--body);padding:5px 10px;border-radius:980px;color:var(--bt-pri-ink);background:var(--bt-pri);}
+  .sp{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(24px,4vw,48px);align-items:center;margin-top:18px;padding:clamp(22px,4vw,40px);}
+  @media (max-width:860px){.sp{grid-template-columns:1fr;}}
+  .sp-marca{display:inline-flex;align-items:center;gap:10px;color:var(--ink);}
+  .sp-marca .sina-simb{width:28px;height:28px;}
+  .sp-marca b{font:700 1.05rem/1 var(--display);letter-spacing:-.01em;}
+  .sp-marca small{display:block;font:500 .5rem/1 var(--body);letter-spacing:.3em;margin-top:4px;}
+  .sp h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,3.2vw,2.6rem);line-height:1.04;letter-spacing:-.015em;margin-top:16px;}
+  .sp-texto > p{margin-top:12px;color:var(--ink-dim);}
+  .sp-lista{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:9px;}
+  .sp-lista li{display:flex;gap:10px;font-size:0.93rem;}
+  .sp-lista li::before{content:"";flex:none;width:18px;height:18px;margin-top:2px;border-radius:50%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-7' fill='none' stroke='%230E2348' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/11px no-repeat,var(--bt-pri);}
+  .sp-acoes{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;}
+  .sp-img{margin:0;position:relative;border-radius:18px;overflow:hidden;background:#0d1a2e;box-shadow:0 0 0 .5px rgba(19,35,63,.12),0 18px 40px -18px rgba(19,35,63,.45);}
+  .sp-img img{display:block;width:100%;height:auto;}
+  .sp-img figcaption{position:absolute;left:12px;bottom:12px;max-width:calc(100% - 24px);padding:7px 13px;border-radius:980px;font-size:0.8rem;font-weight:600;color:#fff;background:rgba(10,20,36,.5);-webkit-backdrop-filter:blur(14px) saturate(1.6);backdrop-filter:blur(14px) saturate(1.6);}
+  @media (max-width:560px){.sp-img figcaption{font-size:0.72rem;left:8px;bottom:8px;}}
   .com-acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;}
   @media (max-width:480px){.com-acoes{flex-direction:column;}}
   .quem-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:14px;}
@@ -829,6 +854,59 @@
             YouTube
           </a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SINA E SINA PROJETOS -->
+  <section class="band" id="sina">
+    <div class="wrap reveal">
+      <div class="section-head">
+        <p class="eyebrow">Ecossistema SINA</p>
+        <h2>Por trás do curso, uma empresa que <em>faz loteamento.</em></h2>
+        <p class="head-sub">O Loteamento do Zero é da SINA Empreendimentos, que projeta, aprova e executa a infraestrutura de loteamentos, do levantamento do terreno ao registro das matrículas. Tudo o que você vê no curso é usado nos nossos próprios projetos.</p>
+      </div>
+      <div class="eco-grid">
+        <div class="eco-card eco-card--aqui vidro">
+          <span class="eco-num">01 · Aprender</span>
+          <h3>Loteamento do Zero</h3>
+          <p>O caminho do terreno bruto até o loteamento aprovado, ensinado por quem faz isso no dia a dia.</p>
+          <span class="eco-aqui">Você está aqui</span>
+        </div>
+        <div class="eco-card vidro">
+          <span class="eco-num">02 · Organizar</span>
+          <h3>SINA Projetos</h3>
+          <p>A plataforma onde o escritório organiza serviços, prazos de aprovação e arquivos, e o cliente acompanha tudo pelo celular.</p>
+        </div>
+        <div class="eco-card vidro">
+          <span class="eco-num">03 · Executar</span>
+          <h3>SINA Empreendimentos</h3>
+          <p>Topografia, projetos, aprovação nos órgãos e obra de infraestrutura com uma equipe só.</p>
+        </div>
+      </div>
+
+      <div class="sp vidro">
+        <div class="sp-texto">
+          <span class="sp-marca"><span class="sina-simb" aria-hidden="true"></span><span><b>SINA Projetos</b><small>PLATAFORMA</small></span></span>
+          <h3>Seu cliente acompanha o projeto <em>sozinho.</em></h3>
+          <p>Feita dentro de uma empresa de engenharia, a plataforma junta serviços, aprovações, arquivos e a parte administrativa do escritório num lugar só. No curso, você aprende a usar o SINA Projetos para apresentar e entregar o loteamento.</p>
+          <ul class="sp-lista">
+            <li>Modelo 3D do loteamento que abre no navegador e no celular</li>
+            <li>Cada protocolo com órgão, prazo e aviso de atraso</li>
+            <li>Arquivos por etapa, até DWG e nuvem de pontos</li>
+            <li>O cliente entra com o próprio e-mail e vê só o que você liberar</li>
+            <li>Link de apresentação para bancos e compradores, com validade</li>
+            <li>Notas, impostos e certidões com aviso antes de vencer</li>
+          </ul>
+          <div class="sp-acoes">
+            <a class="btn btn--amber" href="https://sinaempreendimentos.com.br/plataforma.html" target="_blank" rel="noopener">Conhecer o SINA Projetos</a>
+            <a class="btn btn--ghost" href="https://sinaempreendimentos.com.br/" target="_blank" rel="noopener">Conhecer a SINA</a>
+          </div>
+        </div>
+        <figure class="sp-img">
+          <img src="img/fase5/01-loteamento-3d.webp" alt="Loteamento em 3D aberto no SINA Projetos" width="1600" height="899" loading="lazy" decoding="async">
+          <figcaption>Loteamento real em 3D no SINA Projetos</figcaption>
+        </figure>
       </div>
     </div>
   </section>
