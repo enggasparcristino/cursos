@@ -317,7 +317,15 @@
   }
 
   /* ---------- carrossel de imagens nas fases ---------- */
-  .carrossel{position:relative;margin:20px -26px 0;}
+  .carrossel{position:relative;margin:20px 0 0;}
+  .car-trilho{border-radius:16px;}
+  /* computador: texto de um lado, fotos do outro */
+  @media (min-width:981px){
+    .phase-body:has(.carrossel){display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px;align-items:center;padding:26px;}
+    .phase-body:has(.carrossel) .carrossel{margin:0;}
+    .phase-body:has(.carrossel) .car-pontos{margin-top:10px;}
+    .car-bt{width:34px;height:34px;}
+  }
   .car-trilho{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;border-radius:18px;scrollbar-width:none;
     box-shadow:0 0 0 .5px rgba(19,35,63,.12),0 14px 30px -16px rgba(19,35,63,.35);}
   .car-trilho::-webkit-scrollbar{display:none;}
@@ -778,6 +786,7 @@
         <div class="phase">
           <div class="phase-node">03</div>
           <div class="phase-body vidro">
+            <div class="phase-txt">
             <span class="phase-tag phase-tag--tecnico">Técnico</span>
             <h3>Concepção e modelagem no InfraWorks</h3>
             <p>Do traçado no papel ao loteamento modelado sobre o terreno real, com 24 aulas de InfraWorks passo a passo, mesmo que você nunca tenha aberto o programa.</p>
@@ -787,6 +796,7 @@
               <li>Vias, lotes, drenagem, pontes e simulação de tráfego</li>
               <li>Exportação para o Civil 3D e em FBX e IMX</li>
             </ul>
+            </div>
             <div class="carrossel" data-carrossel>
               <div class="car-trilho" tabindex="0" role="region" aria-label="Imagens: concepção e modelagem no InfraWorks">
               <figure class="car-item"><img src="img/fase3/01-tracado-viario.webp" alt="Traçado do sistema viário sobre o terreno real" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Traçado do sistema viário sobre o terreno real</figcaption></figure>
@@ -804,6 +814,7 @@
         <div class="phase">
           <div class="phase-node">04</div>
           <div class="phase-body vidro">
+            <div class="phase-txt">
             <span class="phase-tag phase-tag--tecnico">Técnico</span>
             <h3>Apresentação cinematográfica</h3>
             <p>O projeto cinza vira imagem e vídeo que fazem o cliente e o investidor enxergarem o empreendimento pronto.</p>
@@ -811,6 +822,7 @@
               <li>Renderização ultra realista com IA</li>
               <li>Vídeos cinematográficos para apresentação</li>
             </ul>
+            </div>
             <div class="carrossel" data-carrossel>
               <div class="car-trilho" tabindex="0" role="region" aria-label="Imagens: apresentação cinematográfica">
               <figure class="car-item"><img src="img/fase4/01-modelo-infraworks.webp" alt="Ponto de partida: o modelo do InfraWorks" width="1280" height="720" loading="lazy" decoding="async"><figcaption>Ponto de partida: o modelo do InfraWorks</figcaption></figure>
@@ -829,6 +841,7 @@
         <div class="phase">
           <div class="phase-node">05</div>
           <div class="phase-body vidro">
+            <div class="phase-txt">
             <span class="phase-tag phase-tag--negocio">Negócio</span> <span class="phase-tag phase-tag--novo">Novo · SINA Projetos</span>
             <h3>Fechamento, entrega e gestão</h3>
             <p>Leve o loteamento em 3D para o celular do cliente, conduza a reunião de aprovação e acompanhe tudo pelo SINA Projetos.</p>
@@ -837,6 +850,7 @@
               <li>Gestão do projeto e das aprovações com o SINA Projetos</li>
               <li>Pós-venda: como isso vira indicação e recorrência</li>
             </ul>
+            </div>
             <div class="carrossel" data-carrossel>
               <div class="car-trilho" tabindex="0" role="region" aria-label="Imagens: fechamento, entrega e gestão">
               <figure class="car-item"><img src="img/fase5/01-loteamento-3d.webp" alt="Loteamento em 3D no SINA Projetos, com lotes, camadas e dados de cada lote" width="1600" height="899" loading="lazy" decoding="async"><figcaption>Disponível no celular: o cliente abre o loteamento em 3D, toca no lote e vê os dados</figcaption></figure>
