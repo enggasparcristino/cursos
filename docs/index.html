@@ -13,7 +13,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Loteamento do Zero</title>
-<meta name="description" content="Do primeiro contato ao loteamento aprovado: o treinamento completo de projetos urbanísticos, da negociação com o cliente à concepção técnica no InfraWorks.">
+<meta name="description" content="Curso e comunidade para engenheiros e arquitetos: do primeiro contato ao loteamento aprovado. Comercial, viabilidade, InfraWorks, render com IA e gestão com o SINA Projetos.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://loteamentodozero.com.br/">
+<meta property="og:title" content="Loteamento do Zero · do primeiro contato ao loteamento aprovado">
+<meta property="og:description" content="Aprenda a fechar o contrato sem baixar o preço, modelar no InfraWorks, apresentar com render de IA e aprovar na prefeitura. Com uma comunidade que aprende junto.">
+<meta property="og:image" content="https://loteamentodozero.com.br/img/fase4/06-render-aereo.webp">
+<meta property="og:locale" content="pt_BR">
 <link rel="icon" type="image/png" href="favicon.png">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#EEF2F7" media="(prefers-color-scheme: light)">
@@ -162,6 +168,7 @@
     .nav.aberto .nav-links li:nth-child(3) a{transition-delay:.1s;}
     .nav.aberto .nav-links li:nth-child(4) a{transition-delay:.15s;}
     .nav.aberto .nav-links li:nth-child(5) a{transition-delay:.2s;}
+    .nav.aberto .nav-links li:nth-child(6) a{transition-delay:.25s;}
     .nav-links a:active{background:rgba(255,255,255,.4);}
     .nav.esc .nav-links a:active{background:rgba(255,255,255,.12);}
     .nav-mbt{display:grid;place-items:center;width:40px;height:40px;flex:none;position:relative;border:0;border-radius:50%;cursor:pointer;padding:0;color:var(--ink);
@@ -316,6 +323,65 @@
     .car-bt{color:var(--ink);background:linear-gradient(180deg,rgba(60,60,66,.86),rgba(36,36,40,.78));box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 8px 20px -8px rgba(0,0,0,.7);}
     .car-pontos i{background:rgba(255,255,255,.18);}
     .zoom button{background:#2a2a2e;color:var(--ink);}
+  }
+
+  /* ---------- seções de conversão ---------- */
+  .head-sub{margin-top:16px;color:var(--ink-dim);font-size:1.05rem;max-width:62ch;}
+  .hero-trust{list-style:none;margin:34px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;}
+  .hero-trust li{font-size:0.82rem;font-weight:500;color:rgba(255,255,255,.86);padding:7px 13px 7px 30px;border-radius:980px;position:relative;
+    background:rgba(255,255,255,.08);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 0 0 .5px rgba(255,255,255,.12);}
+  .hero-trust li::before{content:"";position:absolute;left:12px;top:50%;width:9px;height:5px;margin-top:-4px;border:2px solid var(--claro);border-top:0;border-right:0;transform:rotate(-45deg);}
+  .dor-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+  @media (max-width:980px){.dor-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:560px){.dor-grid{grid-template-columns:1fr;}}
+  .dor-card{padding:24px 22px;display:flex;flex-direction:column;gap:8px;}
+  .dor-card b{font:italic 400 1.6rem/1 var(--serif);color:var(--kicker);}
+  .dor-card h3{font-size:1.05rem;line-height:1.25;}
+  .dor-card p{font-size:0.92rem;color:var(--ink-dim);}
+  .dor-fecho{margin-top:28px;font-size:1.1rem;color:var(--ink-dim);max-width:70ch;}
+  .dor-fecho strong{color:var(--ink);}
+  .aula-obs{margin-top:22px;font-size:0.9rem;color:var(--ink-faint);}
+  .compara{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px;}
+  @media (max-width:820px){.compara{grid-template-columns:1fr;}}
+  .compara-col{padding:clamp(22px,3vw,32px);border-radius:18px;}
+  .compara-col--sim{background:linear-gradient(150deg,rgba(17,40,75,.96),rgba(26,58,102,.92));box-shadow:inset 0 1px 0 rgba(255,255,255,.2);}
+  .compara-tit{font-family:var(--display);font-weight:600;font-size:1rem;margin-bottom:16px;color:var(--ink);}
+  .compara-col--sim .compara-tit{color:#fff;}
+  .compara ul,.quem-card ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:13px;}
+  .compara li,.quem-card li{display:flex;gap:11px;align-items:flex-start;font-size:0.95rem;color:var(--ink-dim);}
+  .compara-col--sim li{color:rgba(255,255,255,.86);}
+  .compara-col--sim .check{background:rgba(255,255,255,.14);}
+  .compara-col--sim .check svg{stroke:#fff;}
+  .check--nao{background:rgba(93,107,128,.14);}
+  .check--nao svg{stroke:var(--ink-faint);}
+  .com-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+  @media (max-width:980px){.com-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:560px){.com-grid{grid-template-columns:1fr;}}
+  .com-card{padding:24px 22px;display:flex;flex-direction:column;gap:10px;}
+  .com-ic{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--bt-pri);color:var(--bt-pri-ink);box-shadow:inset 0 1px 4px rgba(255,255,255,.6);}
+  .com-ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;}
+  .com-card h3{font-size:1.05rem;line-height:1.25;}
+  .com-card p{font-size:0.92rem;color:var(--ink-dim);}
+  .com-acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;}
+  @media (max-width:480px){.com-acoes{flex-direction:column;}}
+  .quem-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:14px;}
+  @media (max-width:820px){.quem-grid{grid-template-columns:1fr;}}
+  .quem-card{padding:clamp(22px,3vw,32px);}
+  .garantia{display:flex;gap:22px;align-items:center;max-width:880px;margin:28px auto 0;padding:clamp(22px,3vw,30px);}
+  @media (max-width:560px){.garantia{flex-direction:column;text-align:center;}}
+  .garantia-selo{position:relative;flex:none;width:76px;height:76px;display:grid;place-items:center;color:var(--kicker);}
+  .garantia-selo svg{position:absolute;inset:0;width:100%;height:100%;fill:rgba(58,111,184,.10);stroke:currentColor;stroke-width:1.3;stroke-linejoin:round;}
+  .garantia-selo svg path+path{fill:none;opacity:0;}
+  .garantia-selo b{position:relative;font:italic 400 2rem/1 var(--serif);margin-top:-4px;}
+  .garantia h3{font-size:1.15rem;}
+  .garantia p{margin-top:6px;color:var(--ink-dim);font-size:0.95rem;}
+  .instr .role a{color:inherit;}
+  .final-obs{margin-top:18px!important;font-size:0.85rem!important;color:rgba(255,255,255,.6)!important;}
+  @media (prefers-color-scheme: dark){
+    .compara-col--sim{background:linear-gradient(150deg,rgba(46,46,52,.95),rgba(28,28,32,.92));}
+    .check--nao{background:rgba(255,255,255,.08);}
+    .com-ic{background:linear-gradient(180deg,rgba(176,203,242,.95),rgba(140,176,228,.88));color:#0E2348;}
+    .garantia-selo svg{fill:rgba(143,179,230,.12);}
   }
 
   /* ---------- frase de efeito ---------- */
@@ -500,9 +566,9 @@
     <div class="nav-menu" id="menu">
       <ul class="nav-links">
         <li><a href="#metodo">Jornada</a></li>
+        <li><a href="#comunidade">Comunidade</a></li>
         <li><a href="#render">Render</a></li>
         <li><a href="#preco">Investimento</a></li>
-        <li><a href="#instrutor">Instrutor</a></li>
         <li><a href="#faq">Dúvidas</a></li>
       </ul>
     </div>
@@ -517,30 +583,85 @@
   <section class="hero escuro">
     <canvas id="terrain" aria-hidden="true"></canvas>
     <div class="wrap hero-body">
-      <p class="eyebrow">Loteamento do Zero</p>
+      <p class="eyebrow">Curso + comunidade para engenheiros e arquitetos</p>
       <h1>Do primeiro contato ao loteamento <em>aprovado.</em></h1>
-      <p class="hero-sub">O único treinamento que ensina a jornada completa de um projeto urbanístico: captar o cliente, precificar, estudar viabilidade, conceber o loteamento e apresentar como os grandes escritórios do mercado.</p>
+      <p class="hero-sub">Aprenda a fechar o contrato sem baixar o preço, modelar o loteamento no InfraWorks, apresentar com render de IA e em 3D no celular do cliente, e levar o projeto até a aprovação. Com quem faz loteamento todos os dias, numa comunidade que aprende junto.</p>
       <div class="hero-actions">
-        <a class="btn btn--amber" href="#preco">Garantir minha vaga</a>
-        <a class="btn btn--ghost" href="#aula">Assistir aula gratuita</a>
+        <a class="btn btn--amber" href="#preco">Quero entrar no curso</a>
+        <a class="btn btn--ghost" href="#aula">Assistir à aula gratuita</a>
       </div>
+      <ul class="hero-trust">
+        <li>Garantia de 7 dias</li>
+        <li>Acesso vitalício</li>
+        <li>Certificado</li>
+        <li>Comunidade de engenheiros e arquitetos</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- DOR -->
+  <section class="band" id="dor">
+    <div class="wrap reveal">
+      <div class="section-head">
+        <p class="eyebrow">Parece familiar?</p>
+        <h2>Você sabe projetar. <em>O problema é todo o resto.</em></h2>
+      </div>
+      <div class="dor-grid">
+        <div class="dor-card vidro"><b>01</b><h3>O orçamento vai e o cliente some</h3><p>Você manda a proposta, ele diz que vai pensar e nunca mais responde.</p></div>
+        <div class="dor-card vidro"><b>02</b><h3>Você baixa o preço para não perder</h3><p>E fecha um loteamento inteiro ganhando menos do que o projeto vale.</p></div>
+        <div class="dor-card vidro"><b>03</b><h3>O projeto volta da prefeitura</h3><p>Uma exigência atrás da outra, e o lançamento dos lotes fica para depois.</p></div>
+        <div class="dor-card vidro"><b>04</b><h3>O modelo cinza não convence</h3><p>O investidor não enxerga o empreendimento numa planta técnica.</p></div>
+      </div>
+      <p class="dor-fecho">Não é falta de técnica. É falta de um método que vá do primeiro contato até a aprovação. <strong>É isso que o Loteamento do Zero entrega.</strong></p>
     </div>
   </section>
 
   <!-- FREE CLASS -->
-  <section class="band" id="aula">
+  <section class="band" id="aula" style="padding-top:0;">
     <div class="wrap class-grid reveal">
       <div>
-        <p class="eyebrow">Aula aberta · sem custo</p>
+        <p class="eyebrow">Aula gratuita · comece por aqui</p>
         <h2>Veja como fechar seu primeiro contrato de loteamento <em>sem baixar seu preço.</em></h2>
         <ul class="class-list">
-          <li>Como estruturar uma proposta que justifica o seu valor</li>
+          <li>Como montar uma proposta que justifica o seu valor</li>
           <li>O erro que faz o cliente sumir depois do orçamento</li>
-          <li>Passo a passo de uma negociação real, do briefing ao "sim"</li>
+          <li>Uma negociação real, passo a passo, do briefing ao "sim"</li>
         </ul>
+        <p class="aula-obs">Assista antes de decidir. Se fizer sentido para você, o curso completo está logo abaixo.</p>
       </div>
       <div class="screen vidro">
         <iframe class="screen-video" data-src="https://www.youtube-nocookie.com/embed/opS-kTwyYd8?autoplay=1&amp;mute=1&amp;rel=0" title="Aula gratuita do Loteamento do Zero" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENTE -->
+  <section class="band" id="diferente">
+    <div class="wrap reveal">
+      <div class="section-head">
+        <p class="eyebrow">Um curso diferente do que você já viu</p>
+        <h2>Não é mais um curso de software. <em>Nem mais uma aula de legislação.</em></h2>
+        <p class="head-sub">Os cursos de programa ensinam onde clicar. Os de legislação ensinam a lei. Quase nenhum ensina o loteamento inteiro, do jeito que ele acontece no escritório, na reunião com o cliente e na prefeitura.</p>
+      </div>
+      <div class="compara vidro">
+        <div class="compara-col">
+          <p class="compara-tit">O que você costuma encontrar</p>
+          <ul>
+            <li><span class="check check--nao"><svg viewBox="0 0 12 12"><path d="M2.5 2.5l7 7M9.5 2.5l-7 7"/></svg></span>Só a ferramenta: Civil 3D ou InfraWorks, sem o processo</li>
+            <li><span class="check check--nao"><svg viewBox="0 0 12 12"><path d="M2.5 2.5l7 7M9.5 2.5l-7 7"/></svg></span>Professor que só dá aula, sem projeto na rua</li>
+            <li><span class="check check--nao"><svg viewBox="0 0 12 12"><path d="M2.5 2.5l7 7M9.5 2.5l-7 7"/></svg></span>Projeto que termina no desenho</li>
+            <li><span class="check check--nao"><svg viewBox="0 0 12 12"><path d="M2.5 2.5l7 7M9.5 2.5l-7 7"/></svg></span>Você estuda sozinho e trava na primeira dúvida</li>
+          </ul>
+        </div>
+        <div class="compara-col compara-col--sim escuro">
+          <p class="compara-tit">No Loteamento do Zero</p>
+          <ul>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>O caminho completo: comercial, viabilidade, projeto, apresentação e aprovação</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Aprende com quem projeta e executa loteamentos na SINA Empreendimentos</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Projeto que termina no contrato assinado e no cliente acompanhando pelo celular</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Você entra numa comunidade de engenheiros e arquitetos que aprende junto</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -550,7 +671,8 @@
     <div class="wrap">
       <div class="section-head reveal">
         <p class="eyebrow">O método</p>
-        <h2>A jornada completa,<br>em 5 fases.</h2>
+        <h2>Cinco fases. <em>Do terreno bruto à aprovação.</em></h2>
+        <p class="head-sub">Você aprende na ordem em que o loteamento acontece de verdade, com as mesmas ferramentas usadas nos projetos da SINA.</p>
       </div>
 
       <div class="phases reveal">
@@ -559,7 +681,7 @@
           <div class="phase-body vidro">
             <span class="phase-tag phase-tag--negocio">Negócio</span>
             <h3>Prospecção e tratativa comercial</h3>
-            <p>Como aparecer para quem decide, conduzir o briefing e fechar o contrato sem baixar o preço.</p>
+            <p>Onde encontrar quem precisa de loteamento, como conduzir a reunião e como cobrar o que o projeto vale.</p>
             <ul class="phase-sub">
               <li>Onde estão os clientes: prefeituras, loteadoras, investidores</li>
               <li>Portfólio que vende, mesmo com poucos projetos</li>
@@ -573,10 +695,11 @@
           <div class="phase-body vidro">
             <span class="phase-tag phase-tag--tecnico">Técnico</span>
             <h3>Estudo de viabilidade</h3>
-            <p>Legislação, restrições e números antes de desenhar a primeira linha.</p>
+            <p>Antes de desenhar a primeira linha, descubra se o terreno para em pé: legislação, restrições e números.</p>
             <ul class="phase-sub">
+              <li>Documentos do terreno e diretrizes da prefeitura</li>
               <li>Uso do solo e restrições ambientais</li>
-              <li>Viabilidade econômica: lotes, área vendável, retorno</li>
+              <li>Viabilidade econômica: lotes, área vendável, VGV e retorno</li>
             </ul>
           </div>
         </div>
@@ -585,7 +708,7 @@
           <div class="phase-body vidro">
             <span class="phase-tag phase-tag--tecnico">Técnico</span>
             <h3>Concepção e modelagem no InfraWorks</h3>
-            <p>Do traçado no papel ao loteamento modelado no InfraWorks, do terreno bruto à malha viária completa, com 24 aulas de InfraWorks passo a passo.</p>
+            <p>Do traçado no papel ao loteamento modelado sobre o terreno real, com 24 aulas de InfraWorks passo a passo, mesmo que você nunca tenha aberto o programa.</p>
             <ul class="phase-sub">
               <li>Traçado viário, quadras, lotes e áreas exigidas por lei</li>
               <li>Superfícies, propostas e temas do terreno</li>
@@ -611,7 +734,7 @@
           <div class="phase-body vidro">
             <span class="phase-tag phase-tag--tecnico">Técnico</span>
             <h3>Apresentação cinematográfica</h3>
-            <p>O projeto cinza vira imagem e vídeo de impacto.</p>
+            <p>O projeto cinza vira imagem e vídeo que fazem o cliente e o investidor enxergarem o empreendimento pronto.</p>
             <ul class="phase-sub">
               <li>Renderização ultra realista com IA</li>
               <li>Vídeos cinematográficos para apresentação</li>
@@ -636,7 +759,7 @@
           <div class="phase-body vidro">
             <span class="phase-tag phase-tag--negocio">Negócio</span> <span class="phase-tag phase-tag--novo">Novo · SINA Projetos</span>
             <h3>Fechamento, entrega e gestão</h3>
-            <p>Apresente o loteamento em 3D no celular do cliente e acompanhe o projeto até a aprovação pelo SINA Projetos.</p>
+            <p>Leve o loteamento em 3D para o celular do cliente, conduza a reunião de aprovação e acompanhe tudo pelo SINA Projetos.</p>
             <ul class="phase-sub">
               <li>O modelo do InfraWorks aberto no celular na reunião de aprovação</li>
               <li>Gestão do projeto e das aprovações com o SINA Projetos</li>
@@ -653,17 +776,115 @@
     <h2 class="reveal">Do terreno bruto<br>ao contrato <em>assinado.</em></h2>
   </section>
 
+  <!-- INSTRUCTOR -->
+  <section class="band" id="instrutor">
+    <div class="wrap vidro instr-card instr-grid reveal">
+      <div class="stamp">
+        <img src="gaspar-cristino.jpg" alt="Gaspar Cristino" loading="lazy">
+        <span class="stamp-ring" aria-hidden="true"></span>
+      </div>
+      <div class="instr">
+        <p class="eyebrow">Quem ensina · quem faz</p>
+        <h2 style="margin-top:14px;">Gaspar Cristino</h2>
+        <span class="role">Engenheiro Civil &amp; Técnico em Edificações · <a href="https://sinaempreendimentos.com.br/" target="_blank" rel="noopener">SINA Empreendimentos</a></span>
+        <p class="bio">Trabalho com loteamento todos os dias na SINA Empreendimentos, empresa de projeto, aprovação e obra de infraestrutura urbana: topografia com drone, projeto urbanístico, drenagem, pavimentação e aprovação até o registro dos lotes.</p>
+        <p class="bio">Na prática, aprendi que o projeto mais bonito não é o que mais fecha contrato. O que fecha é a forma como você conduz o cliente, do primeiro contato até a aprovação.</p>
+        <p class="bio">No Loteamento do Zero eu abro esse processo inteiro: o comercial, o técnico e as ferramentas que uso nos meus próprios projetos.</p>
+        <div class="socials">
+          <a class="social" href="https://www.instagram.com/loteamento.do.zero" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 2 .25 2.5.42a5 5 0 011.8 1.16 5 5 0 011.16 1.8c.17.5.36 1.3.42 2.5.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.25 2-.42 2.5a5 5 0 01-1.16 1.8 5 5 0 01-1.8 1.16c-.5.17-1.3.36-2.5.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-2-.25-2.5-.42a5 5 0 01-1.8-1.16 5 5 0 01-1.16-1.8c-.17-.5-.36-1.3-.42-2.5C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.06-1.2.25-2 .42-2.5a5 5 0 011.16-1.8A5 5 0 015.65 1.64c.5-.17 1.3-.36 2.5-.42C9.4 1.2 9.8 1.2 12 1.2zm0 3.05a6.75 6.75 0 100 13.5 6.75 6.75 0 000-13.5zm0 11.13a4.38 4.38 0 110-8.76 4.38 4.38 0 010 8.76zm7-11.4a1.58 1.58 0 11-3.15 0 1.58 1.58 0 013.15 0z"/></svg>
+            @loteamento.do.zero
+          </a>
+          <a class="social" href="https://www.tiktok.com/@eng.gaspar.cristino" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M16.6 1.9c.9 1.6 2.5 2.7 4.4 2.9v3.1c-1.6 0-3.1-.5-4.4-1.4v6.9a6.4 6.4 0 11-6.4-6.4c.3 0 .6 0 .9.1v3.2a3.2 3.2 0 103.2 3.2V1.9h2.3z"/></svg>
+            @eng.gaspar.cristino
+          </a>
+          <a class="social" href="https://www.youtube.com/@loteamentodozero" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M23 12s0-3.6-.46-5.3a3 3 0 00-2.1-2.1C18.7 4 12 4 12 4s-6.7 0-8.44.6a3 3 0 00-2.1 2.1C1 8.4 1 12 1 12s0 3.6.46 5.3a3 3 0 002.1 2.1C5.3 20 12 20 12 20s6.7 0 8.44-.6a3 3 0 002.1-2.1C23 15.6 23 12 23 12zM9.8 15.5V8.5L16 12l-6.2 3.5z"/></svg>
+            YouTube
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMUNIDADE -->
+  <section class="band" id="comunidade">
+    <div class="wrap reveal">
+      <div class="section-head">
+        <p class="eyebrow">Comunidade</p>
+        <h2>Aqui ninguém aprende <em>sozinho.</em></h2>
+        <p class="head-sub">O Loteamento do Zero nasceu dentro de uma comunidade de engenheiros e arquitetos que trocam projeto, dúvida e oportunidade toda semana. O grupo é aberto: você pode entrar hoje, antes mesmo de comprar o curso.</p>
+      </div>
+      <div class="com-grid">
+        <div class="com-card vidro">
+          <span class="com-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17 20v-1.5a3.5 3.5 0 00-3.5-3.5h-3A3.5 3.5 0 007 18.5V20M12 11a3 3 0 100-6 3 3 0 000 6zM21 20v-1a3 3 0 00-2.2-2.9M16.5 5.2a3 3 0 010 5.6M3 20v-1a3 3 0 012.2-2.9M7.5 5.2a3 3 0 000 5.6"/></svg></span>
+          <h3>Grupo Engenharia &amp; Urbanismo</h3>
+          <p>Engenheiros, arquitetos, técnicos e estudantes no WhatsApp e no Telegram, trocando experiência de projeto, obra e aprovação.</p>
+        </div>
+        <div class="com-card vidro">
+          <span class="com-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h11l3 3v13H5zM9 9h6M9 13h6M9 17h4"/></svg></span>
+          <h3>Boletim Do Lote à Notícia</h3>
+          <p>Toda semana, um PDF com as notícias do setor, editais e normas, cada uma com resumo e link oficial.</p>
+        </div>
+        <div class="com-card vidro">
+          <span class="com-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h5l2-3 2 6 2-3h5M4 6h16M4 18h16"/></svg></span>
+          <h3>Oportunidades e parcerias</h3>
+          <p>Vagas, indicações e parcerias entre profissionais da área circulam no grupo, entre quem fala a mesma língua.</p>
+        </div>
+        <div class="com-card vidro">
+          <span class="com-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2l.9-5.5-4-3.9 5.5-.8z"/></svg></span>
+          <h3>Mentoria em grupo</h3>
+          <p>Para quem quer ir além do curso: turma fechada, com revisão dos seus projetos reais.</p>
+        </div>
+      </div>
+      <div class="com-acoes">
+        <a class="btn btn--amber" href="https://chat.whatsapp.com/H3xyGVZpuQFASIuLWMq83f" target="_blank" rel="noopener">Entrar no grupo gratuito</a>
+        <a class="btn btn--ghost" href="https://t.me/+ntv72zvN119kYzg5" target="_blank" rel="noopener">Prefiro o Telegram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARA QUEM -->
+  <section class="band" id="para-quem" style="padding-top:0;">
+    <div class="wrap reveal">
+      <div class="section-head">
+        <p class="eyebrow">Antes de entrar</p>
+        <h2>Este curso é para você <em>se...</em></h2>
+      </div>
+      <div class="quem-grid">
+        <div class="quem-card vidro">
+          <p class="compara-tit">É para você</p>
+          <ul>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>É engenheiro, arquiteto ou técnico e quer entrar no mercado de loteamentos</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Já faz projeto, mas perde contrato por preço ou não sabe quanto cobrar</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Quer apresentar com a qualidade dos grandes escritórios, mesmo trabalhando sozinho</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Quer aprender com quem faz, e não só com quem ensina</li>
+          </ul>
+        </div>
+        <div class="quem-card vidro">
+          <p class="compara-tit">Não é para você</p>
+          <ul>
+            <li><span class="check check--nao"><svg viewBox="0 0 12 12"><path d="M2.5 2.5l7 7M9.5 2.5l-7 7"/></svg></span>Procura só um curso de botões de software</li>
+            <li><span class="check check--nao"><svg viewBox="0 0 12 12"><path d="M2.5 2.5l7 7M9.5 2.5l-7 7"/></svg></span>Quer resultado sem colocar a mão no projeto</li>
+            <li><span class="check check--nao"><svg viewBox="0 0 12 12"><path d="M2.5 2.5l7 7M9.5 2.5l-7 7"/></svg></span>Não pretende trabalhar com loteamento ou infraestrutura urbana</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- CURSO SEPARADO: RENDERIZAÇÃO -->
   <section class="band" id="render">
     <div class="wrap reveal">
       <div class="section-head">
         <p class="eyebrow">Curso separado · só renderização</p>
-        <h2>Só quer imagens <em>de impacto?</em></h2>
+        <h2>Só precisa de imagens <em>que vendem?</em></h2>
       </div>
       <div class="render-card vidro">
         <div class="render-info">
           <h3>Renderização de Loteamentos com IA</h3>
-          <p>Para quem já tem o projeto e quer transformar o modelo cinza em imagens e vídeos que vendem. É um curso à parte, mais curto e mais barato.</p>
+          <p>Para quem já tem o projeto e quer transformar o modelo cinza em imagens e vídeos que impressionam o cliente. É um curso à parte, curto, direto e mais barato.</p>
           <ul class="plan-list">
             <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Imagens ultra-realistas com IA</li>
             <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Desenho artístico</li>
@@ -686,7 +907,7 @@
     <div class="wrap reveal">
       <div class="section-head">
         <p class="eyebrow eyebrow--amber">Investimento</p>
-        <h2>O curso completo, <em>da prospecção à aprovação.</em></h2>
+        <h2>Tudo para fechar e aprovar <em>o seu próximo loteamento.</em></h2>
       </div>
 
       <div class="plans">
@@ -697,26 +918,35 @@
           <div class="plan-price">R$ 697<small>,00</small></div>
           <div class="plan-install">ou 10x de R$ 83,77 no cartão</div>
           <ul class="plan-list">
-            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>As 5 fases completas, da prospecção à entrega</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>As 5 fases, da prospecção à aprovação</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>24 aulas de InfraWorks, do zero ao loteamento modelado</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Curso de Renderização com IA incluso (vendido à parte por R$ 47)</li>
             <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Novo: apresentação em 3D no celular e gestão com o SINA Projetos</li>
-            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Inclui o curso de Renderização com IA</li>
             <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Bônus: kit de modelos de proposta e contrato</li>
-            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Certificado de conclusão digital</li>
-            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Acesso vitalício</li>
-            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Garantia incondicional de 7 dias</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Comunidade de engenheiros e arquitetos</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Certificado de conclusão e acesso vitalício</li>
           </ul>
-          <a class="btn btn--amber btn--block" href="https://pay.hotmart.com/O101945161E" target="_blank" rel="noopener">Comprar agora</a>
+          <a class="btn btn--amber btn--block" href="https://pay.hotmart.com/O101945161E" target="_blank" rel="noopener">Quero entrar no curso</a>
         </div>
 
         <div class="plan vidro">
-          <span class="plan-tag">Upsell · turmas limitadas</span>
+          <span class="plan-tag">Para ir além · turmas limitadas</span>
           <h3>Mentoria em Grupo</h3>
           <div class="plan-install" style="margin-top:4px;">turma fechada</div>
           <ul class="plan-list">
             <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Revisão dos seus projetos reais</li>
             <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Grupo fechado com acompanhamento direto</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Tire dúvidas do seu caso com quem projeta e executa loteamentos</li>
           </ul>
           <a class="btn btn--ghost btn--block" href="https://wa.me/5563981034982?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20a%20Mentoria%20em%20Grupo" target="_blank" rel="noopener">Quero saber mais</a>
+        </div>
+      </div>
+
+      <div class="garantia vidro">
+        <span class="garantia-selo" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5l7.5 3v6c0 4.6-3.2 8.6-7.5 10-4.3-1.4-7.5-5.4-7.5-10v-6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><b>7</b></span>
+        <div>
+          <h3>Garantia incondicional de 7 dias</h3>
+          <p>Entre, assista às aulas e aplique. Se em até 7 dias você achar que o curso não é para você, devolvemos 100% do valor. Sem perguntas e sem letra miúda.</p>
         </div>
       </div>
 
@@ -724,50 +954,26 @@
     </div>
   </section>
 
-  <!-- INSTRUCTOR -->
-  <section class="band" id="instrutor">
-    <div class="wrap vidro instr-card instr-grid reveal">
-      <div class="stamp">
-        <img src="gaspar-cristino.jpg" alt="Gaspar Cristino" loading="lazy">
-        <span class="stamp-ring" aria-hidden="true"></span>
-      </div>
-      <div class="instr">
-        <p class="eyebrow">Quem ensina</p>
-        <h2 style="margin-top:14px;">Gaspar Cristino</h2>
-        <span class="role">Engenheiro Civil &amp; Técnico em Edificações</span>
-        <p class="bio">Minha carreira é focada no desenvolvimento de cidades mais eficientes. Ao longo dela, aprendi que o projeto mais bonito não é o que mais fecha contrato. É a forma como você conduz o cliente do primeiro contato até a aprovação.</p>
-        <p class="bio">Agora estou transmitindo esse processo completo para outros engenheiros, arquitetos e urbanistas: da negociação comercial à concepção técnica do loteamento.</p>
-        <div class="socials">
-          <a class="social" href="https://www.instagram.com/loteamento.do.zero" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 2 .25 2.5.42a5 5 0 011.8 1.16 5 5 0 011.16 1.8c.17.5.36 1.3.42 2.5.06 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.25 2-.42 2.5a5 5 0 01-1.16 1.8 5 5 0 01-1.8 1.16c-.5.17-1.3.36-2.5.42-1.3.06-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-2-.25-2.5-.42a5 5 0 01-1.8-1.16 5 5 0 01-1.16-1.8c-.17-.5-.36-1.3-.42-2.5C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.06-1.2.25-2 .42-2.5a5 5 0 011.16-1.8A5 5 0 015.65 1.64c.5-.17 1.3-.36 2.5-.42C9.4 1.2 9.8 1.2 12 1.2zm0 3.05a6.75 6.75 0 100 13.5 6.75 6.75 0 000-13.5zm0 11.13a4.38 4.38 0 110-8.76 4.38 4.38 0 010 8.76zm7-11.4a1.58 1.58 0 11-3.15 0 1.58 1.58 0 013.15 0z"/></svg>
-            @loteamento.do.zero
-          </a>
-          <a class="social" href="https://www.tiktok.com/@eng.gaspar.cristino" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24"><path d="M16.6 1.9c.9 1.6 2.5 2.7 4.4 2.9v3.1c-1.6 0-3.1-.5-4.4-1.4v6.9a6.4 6.4 0 11-6.4-6.4c.3 0 .6 0 .9.1v3.2a3.2 3.2 0 103.2 3.2V1.9h2.3z"/></svg>
-            @eng.gaspar.cristino
-          </a>
-          <a class="social" href="https://www.youtube.com/@loteamentodozero" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24"><path d="M23 12s0-3.6-.46-5.3a3 3 0 00-2.1-2.1C18.7 4 12 4 12 4s-6.7 0-8.44.6a3 3 0 00-2.1 2.1C1 8.4 1 12 1 12s0 3.6.46 5.3a3 3 0 002.1 2.1C5.3 20 12 20 12 20s6.7 0 8.44-.6a3 3 0 002.1-2.1C23 15.6 23 12 23 12zM9.8 15.5V8.5L16 12l-6.2 3.5z"/></svg>
-            YouTube
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- FAQ -->
   <section class="band" id="faq">
     <div class="wrap reveal" style="max-width:800px;">
       <p class="eyebrow">Dúvidas frequentes</p>
-      <h2 style="margin-top:14px;font-size:clamp(1.8rem,3.6vw,2.6rem);">Antes de decidir.</h2>
+      <h2 style="margin-top:14px;font-size:clamp(1.8rem,3.6vw,2.6rem);">Ainda com dúvida? <em>Normal.</em></h2>
 
       <div class="faq-list vidro">
         <div class="faq-item" data-open="true">
           <button class="faq-q" aria-expanded="true">
-            Para quem é esse treinamento?
+            Para quem é o curso?
             <svg class="chev" viewBox="0 0 16 16"><path d="M8 1v14M1 8h14" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
           </button>
-          <div class="faq-a-wrap"><div class="faq-a-inner"><p class="faq-a">Engenheiros civis, arquitetos, urbanistas e técnicos que querem aprender a jornada completa de um loteamento, da captação do cliente até a entrega do projeto aprovado, mesmo que nunca tenham fechado um contrato sozinhos.</p></div></div>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><p class="faq-a">Para engenheiros civis, arquitetos, urbanistas e técnicos que querem aprender o loteamento inteiro, da captação do cliente até o projeto aprovado, mesmo que nunca tenham fechado um contrato sozinhos.</p></div></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" aria-expanded="false">
+            Nunca fiz um loteamento. Consigo acompanhar?
+            <svg class="chev" viewBox="0 0 16 16"><path d="M8 1v14M1 8h14" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><p class="faq-a">Sim. O curso segue a ordem real de um loteamento, do primeiro contato com o cliente até a aprovação, e explica cada etapa a partir do zero. Você pode aplicar no seu primeiro projeto enquanto estuda.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
           <button class="faq-q" aria-expanded="false">
@@ -778,10 +984,17 @@
         </div>
         <div class="faq-item" data-open="false">
           <button class="faq-q" aria-expanded="false">
+            Como funciona a comunidade?
+            <svg class="chev" viewBox="0 0 16 16"><path d="M8 1v14M1 8h14" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><p class="faq-a">É o grupo Engenharia &amp; Urbanismo, no WhatsApp e no Telegram, com engenheiros, arquitetos, técnicos e estudantes. Lá circulam dúvidas técnicas, oportunidades, editais e o boletim semanal Do Lote à Notícia. É gratuito e você pode entrar antes mesmo de comprar o curso.</p></div></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" aria-expanded="false">
             Como funciona a garantia?
             <svg class="chev" viewBox="0 0 16 16"><path d="M8 1v14M1 8h14" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
           </button>
-          <div class="faq-a-wrap"><div class="faq-a-inner"><p class="faq-a">Você tem até 7 dias após a compra para pedir reembolso integral, sem perguntas.</p></div></div>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><p class="faq-a">Você tem até 7 dias após a compra para pedir o reembolso integral, direto pela Hotmart, sem precisar explicar o motivo.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
           <button class="faq-q" aria-expanded="false">
@@ -818,12 +1031,14 @@
   <!-- FINAL CTA -->
   <section class="band final-cta escuro">
     <div class="wrap reveal">
-      <p class="eyebrow" style="justify-content:center;">Última chamada</p>
-      <h2 style="margin-top:14px;">Pare de perder projeto pra quem cobra mais barato.</h2>
-      <p>Aprenda a jornada completa e feche seu próximo loteamento com autoridade, do primeiro contato até a aprovação.</p>
+      <p class="eyebrow" style="justify-content:center;">Sua próxima decisão</p>
+      <h2 style="margin-top:14px;">Pare de perder projeto para quem cobra <em>mais barato.</em></h2>
+      <p>Entre no curso, aprenda o caminho completo e faça parte de uma comunidade que aprende junto. Se não for para você, a garantia de 7 dias devolve cada centavo.</p>
       <div class="hero-actions">
-        <a class="btn btn--amber" href="https://pay.hotmart.com/O101945161E" target="_blank" rel="noopener">Garantir minha vaga por R$ 697</a>
+        <a class="btn btn--amber" href="https://pay.hotmart.com/O101945161E" target="_blank" rel="noopener">Quero entrar por R$ 697</a>
+        <a class="btn btn--ghost" href="#aula">Ver a aula gratuita primeiro</a>
       </div>
+      <p class="final-obs">ou 10x de R$ 83,77 no cartão · PIX ou boleto pela Hotmart</p>
     </div>
   </section>
 
@@ -831,7 +1046,7 @@
 
 <footer>
   <div class="wrap">
-    <p>© 2025 Gaspar Cristino. Todos os direitos reservados.</p>
+    <p>© 2026 Gaspar Cristino · Loteamento do Zero. Todos os direitos reservados.</p>
     <div class="foot-links">
       <a href="https://www.instagram.com/loteamento.do.zero" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.tiktok.com/@eng.gaspar.cristino" target="_blank" rel="noopener">TikTok</a>
@@ -843,7 +1058,7 @@
 <div class="sticky-cta" id="stickyCta">
   <div class="wrap">
     <span class="info">Loteamento do Zero · <b>R$ 697,00</b> ou 10x R$ 83,77</span>
-    <a class="btn btn--amber" href="https://pay.hotmart.com/O101945161E" target="_blank" rel="noopener">Garantir vaga</a>
+    <a class="btn btn--amber" href="https://pay.hotmart.com/O101945161E" target="_blank" rel="noopener">Quero entrar</a>
   </div>
 </div>
 
