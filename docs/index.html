@@ -374,6 +374,21 @@
   .garantia-selo svg path+path{fill:none;opacity:0;}
   .garantia-selo b{position:relative;font:italic 400 2rem/1 var(--serif);margin-top:-4px;}
   .garantia h3{font-size:1.15rem;}
+  /* selo SINA: quem está por trás do curso */
+  .sina-simb{display:inline-block;flex:none;width:34px;height:34px;background:currentColor;
+    -webkit-mask:url(img/sina-simbolo.png) center/contain no-repeat;mask:url(img/sina-simbolo.png) center/contain no-repeat;}
+  .sina-marca{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;}
+  .sina-marca b{display:block;font:700 1.25rem/1 var(--display);letter-spacing:-.01em;}
+  .sina-marca small{display:block;font:500 .5rem/1 var(--body);letter-spacing:.3em;margin-top:5px;}
+  .sina-apoio{display:flex;gap:26px;align-items:center;max-width:880px;margin:18px auto 0;padding:clamp(20px,3vw,28px);}
+  .sina-apoio .sina-marca{flex:none;padding-right:26px;border-right:1px solid rgba(19,35,63,.12);}
+  .sina-apoio p{color:var(--ink-dim);font-size:0.92rem;}
+  .sina-apoio .sina-doc{margin-top:6px;font-size:0.78rem;color:var(--ink-faint);letter-spacing:.01em;}
+  .sina-apoio a.sina-site{color:var(--accent);font-weight:600;text-decoration:none;white-space:nowrap;}
+  @media (max-width:560px){.sina-apoio{flex-direction:column;text-align:center;gap:14px;}.sina-apoio .sina-marca{padding:0 0 14px;border-right:0;border-bottom:1px solid rgba(19,35,63,.12);}}
+  .foot-sina{display:flex;align-items:center;gap:10px;flex-basis:100%;padding-top:16px;margin-top:4px;border-top:1px solid rgba(19,35,63,.10);}
+  .foot-sina .sina-simb{width:22px;height:22px;color:var(--ink-dim);}
+  @media (prefers-color-scheme: dark){.sina-apoio .sina-marca{border-color:rgba(255,255,255,.12);}.foot-sina{border-color:rgba(255,255,255,.10);}}
   .garantia p{margin-top:6px;color:var(--ink-dim);font-size:0.95rem;}
   .instr .role a{color:inherit;}
   .final-obs{margin-top:18px!important;font-size:0.85rem!important;color:rgba(255,255,255,.6)!important;}
@@ -960,6 +975,16 @@
         </div>
       </div>
 
+      <div class="sina-apoio vidro">
+        <a class="sina-marca" href="https://sinaempreendimentos.com.br/" target="_blank" rel="noopener" aria-label="SINA Empreendimentos">
+          <span class="sina-simb" aria-hidden="true"></span><span><b>SINA</b><small>EMPREENDIMENTOS</small></span>
+        </a>
+        <div>
+          <p>O Loteamento do Zero é uma realização da <b>SINA Empreendimentos</b>, empresa que projeta, aprova e executa a infraestrutura de loteamentos. Você aprende com o método que uma empresa de verdade usa todos os dias. <a class="sina-site" href="https://sinaempreendimentos.com.br/" target="_blank" rel="noopener">Conheça a SINA →</a></p>
+          <p class="sina-doc">CRISTINO EMPREENDIMENTOS LTDA · CNPJ 53.742.260/0001-07</p>
+        </div>
+      </div>
+
       <p class="guarantee-note">As aulas de gestão com o SINA Projetos estão em gravação e entram na área de membros assim que ficarem prontas.<br>Pagamento processado via Hotmart, com PIX, boleto ou cartão em até 10x, em ambiente 100% seguro.</p>
     </div>
   </section>
@@ -1062,6 +1087,7 @@
       <a href="https://www.tiktok.com/@eng.gaspar.cristino" target="_blank" rel="noopener">TikTok</a>
       <a href="https://www.youtube.com/@loteamentodozero" target="_blank" rel="noopener">YouTube</a>
     </div>
+    <p class="foot-sina"><span class="sina-simb" aria-hidden="true"></span>Uma realização SINA Empreendimentos · CRISTINO EMPREENDIMENTOS LTDA · CNPJ 53.742.260/0001-07</p>
   </div>
 </footer>
 
