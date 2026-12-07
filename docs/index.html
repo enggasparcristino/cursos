@@ -161,6 +161,7 @@
     .nav.aberto .nav-links li:nth-child(2) a{transition-delay:.05s;}
     .nav.aberto .nav-links li:nth-child(3) a{transition-delay:.1s;}
     .nav.aberto .nav-links li:nth-child(4) a{transition-delay:.15s;}
+    .nav.aberto .nav-links li:nth-child(5) a{transition-delay:.2s;}
     .nav-links a:active{background:rgba(255,255,255,.4);}
     .nav.esc .nav-links a:active{background:rgba(255,255,255,.12);}
     .nav-mbt{display:grid;place-items:center;width:40px;height:40px;flex:none;position:relative;border:0;border-radius:50%;cursor:pointer;padding:0;color:var(--ink);
@@ -264,6 +265,32 @@
     .phase{grid-template-columns:40px 1fr;gap:12px;}
     .phase-node{width:40px;height:40px;font-size:1.25rem;margin-top:16px;}
     .phase-body{padding:18px 18px;border-radius:20px;}
+  }
+
+  /* ---------- novidades: SINA Projetos e IA ---------- */
+  .novo-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:stretch;}
+  @media (max-width:900px){.novo-grid{grid-template-columns:1fr;}}
+  .novo-card{padding:clamp(26px,3.4vw,40px);display:flex;flex-direction:column;gap:14px;position:relative;}
+  .novo-card.escuro{background:linear-gradient(150deg,rgba(17,40,75,.94),rgba(26,58,102,.90));border-color:rgba(255,255,255,.18);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 0 0 .5px rgba(9,24,50,.3),0 30px 60px -24px rgba(17,40,75,.6);}
+  .novo-mod{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+  .novo-pill{font-family:var(--body);font-weight:600;font-size:12px;padding:5px 12px;border-radius:980px;
+    background:linear-gradient(180deg,rgba(226,237,255,.94),rgba(196,218,250,.84));color:var(--bt-pri-ink);box-shadow:inset 0 1px 4px rgba(255,255,255,.6);}
+  .novo-pill--leve{background:rgba(58,111,184,.13);color:#123063;box-shadow:none;}
+  .novo-card .plan-tag{margin:0;}
+  .novo-card.escuro .plan-tag{color:var(--claro);}
+  .novo-card h3{font-family:var(--serif);font-weight:400;font-size:clamp(1.9rem,3.2vw,2.6rem);line-height:1.04;letter-spacing:-.015em;}
+  .novo-card > p{color:var(--ink-dim);font-size:1rem;max-width:58ch;}
+  .novo-card.escuro > p{color:rgba(255,255,255,.74);}
+  .novo-card .plan-list{flex:none;}
+  .novo-card.escuro .plan-list li{color:rgba(255,255,255,.84);}
+  .novo-card.escuro .check{background:rgba(255,255,255,.14);}
+  .novo-card.escuro .check svg{stroke:#fff;}
+  .novo-nota{font-size:0.85rem;color:var(--ink-faint);margin-top:22px;text-align:center;}
+  @media (prefers-color-scheme: dark){
+    .novo-card.escuro{background:linear-gradient(150deg,rgba(46,46,52,.95),rgba(28,28,32,.92));border-color:rgba(255,255,255,.10);}
+    .novo-pill--leve{color:#C9DBF5;background:rgba(143,179,230,.16);}
+    .novo-pill{background:linear-gradient(180deg,rgba(176,203,242,.95),rgba(140,176,228,.88));color:#0E2348;}
   }
 
   /* ---------- frase de efeito ---------- */
@@ -448,6 +475,7 @@
     <div class="nav-menu" id="menu">
       <ul class="nav-links">
         <li><a href="#metodo">Jornada</a></li>
+        <li><a href="#novidades">Novidades</a></li>
         <li><a href="#preco">Investimento</a></li>
         <li><a href="#instrutor">Instrutor</a></li>
         <li><a href="#faq">Dúvidas</a></li>
@@ -554,10 +582,11 @@
           <div class="phase-body vidro">
             <span class="phase-tag phase-tag--tecnico">Técnico</span>
             <h3>Modelagem técnica</h3>
-            <p>O loteamento ganha forma real dentro do InfraWorks, do terreno bruto à malha viária completa.</p>
+            <p>O loteamento ganha forma real dentro do InfraWorks, do terreno bruto à malha viária completa, em 24 aulas passo a passo.</p>
             <ul class="phase-sub">
               <li>Gerenciamento de superfícies, propostas e temas do terreno</li>
               <li>Criação de vias, lotes, drenagem, pontes e simulação de tráfego</li>
+              <li>Exportação para o Civil 3D e em FBX e IMX</li>
             </ul>
           </div>
         </div>
@@ -586,6 +615,46 @@
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- NOVIDADES: SINA PROJETOS + IA -->
+  <section class="band" id="novidades" style="padding-top:0;">
+    <div class="wrap reveal">
+      <div class="section-head">
+        <p class="eyebrow">Novidade no curso</p>
+        <h2>Seu cliente vê o loteamento <em>em 3D no celular.</em></h2>
+      </div>
+
+      <div class="novo-grid">
+        <div class="novo-card vidro escuro">
+          <div class="novo-mod"><span class="novo-pill">Módulo 8 · Novo</span><span class="plan-tag">10 aulas</span></div>
+          <h3>Apresentação e gestão com o SINA Projetos</h3>
+          <p>Leve o modelo do InfraWorks para o celular do cliente e deixe que ele acompanhe o projeto sozinho. Você para de dar notícia por telefone e volta a projetar.</p>
+          <ul class="plan-list">
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Exportar do InfraWorks em FBX e IMX e abrir o loteamento em 3D no celular</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Roteiro de reunião com o modelo na mão, pelo celular ou tablet</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Link de apresentação para banco, comprador e prefeitura, com validade definida</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Cronograma, orçamento por disciplina e aprovações com prazo e aviso de atraso</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Lotes, vendas e VGV, relatório fotográfico da obra e gestão do escritório</li>
+          </ul>
+        </div>
+
+        <div class="novo-card vidro">
+          <div class="novo-mod"><span class="novo-pill novo-pill--leve">Módulo 9 · Bônus</span><span class="plan-tag">6 aulas</span></div>
+          <h3>IA no escritório de loteamento</h3>
+          <p>O que hoje toma uma tarde, feito em minutos.</p>
+          <ul class="plan-list">
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Proposta e contrato com IA em 10 minutos</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Memorial descritivo e resposta a exigências da prefeitura</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Posts e legendas para divulgar seus renders</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Monte seu próprio sistema de gestão com IA, sem programar</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Biblioteca de prompts para baixar</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="novo-nota">Os módulos 8 e 9 estão em gravação e entram na área de membros assim que ficarem prontos.</p>
     </div>
   </section>
 
@@ -623,6 +692,8 @@
           <div class="plan-install">ou 10x de R$ 83,77 no cartão</div>
           <ul class="plan-list">
             <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>As 7 fases completas, da prospecção à entrega</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Novo: apresentação em 3D no celular e gestão com o SINA Projetos</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Bônus: IA no escritório de loteamento</li>
             <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Bônus: kit de modelos de proposta e contrato</li>
             <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Certificado de conclusão digital</li>
             <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Acesso vitalício</li>
@@ -719,6 +790,13 @@
             <svg class="chev" viewBox="0 0 16 16"><path d="M8 1v14M1 8h14" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
           </button>
           <div class="faq-a-wrap"><div class="faq-a-inner"><p class="faq-a">Acesso vitalício. Você assiste quantas vezes quiser, no seu ritmo, dentro da área de membros.</p></div></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" aria-expanded="false">
+            O que é o SINA Projetos?
+            <svg class="chev" viewBox="0 0 16 16"><path d="M8 1v14M1 8h14" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><p class="faq-a">É a plataforma de gestão de projetos que nasceu dentro da SINA Empreendimentos e é usada nos próprios loteamentos dela. Funciona no navegador do computador e do celular, sem instalar nada. No Módulo 8 você aprende a usá-la para apresentar o loteamento em 3D e deixar o cliente acompanhar o projeto.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
           <button class="faq-q" aria-expanded="false">
