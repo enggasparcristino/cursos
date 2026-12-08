@@ -473,6 +473,14 @@
   .garantia-selo svg path+path{fill:none;opacity:0;}
   .garantia-selo b{position:relative;font:italic 400 2rem/1 var(--serif);margin-top:-4px;}
   .garantia h3{font-size:1.15rem;}
+  .estudante{display:flex;gap:22px;align-items:flex-start;max-width:880px;margin:28px auto 0;padding:clamp(22px,3vw,30px);}
+  .estudante-ic{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:var(--accent);border:.5px solid color-mix(in srgb,var(--accent) 45%,transparent);}
+  .estudante-ic svg{width:26px;height:26px;}
+  .estudante-tag{display:inline-block;font:600 10px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;padding:7px 11px;border-radius:980px;color:#102A55;background:linear-gradient(#E3EDFB,#B9D1F4);}
+  .estudante h3{margin-top:10px;font-size:1.15rem;}
+  .estudante p{margin-top:6px;color:var(--ink-dim);font-size:0.95rem;}
+  .estudante .estudante-obs{margin-top:10px;font-size:0.8rem;color:var(--ink-faint);}
+  @media (max-width:560px){.estudante{flex-direction:column;gap:14px;}}
   /* selo SINA: quem está por trás do curso */
   .sina-simb{display:inline-block;flex:none;width:34px;height:34px;background:currentColor;
     -webkit-mask:url(img/sina-simbolo.png) center/contain no-repeat;mask:url(img/sina-simbolo.png) center/contain no-repeat;}
@@ -876,6 +884,7 @@
             <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Curso de Renderização com IA incluso (vendido à parte por R$ 47)</li>
             <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Novo: apresentação em 3D no celular e gestão com o SINA Projetos</li>
             <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Bônus: kit de modelos de proposta e contrato</li>
+            <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Bônus para estudantes: ajuda para ativar InfraWorks, Civil 3D e toda a Autodesk de graça</li>
             <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Comunidade de engenheiros e arquitetos</li>
             <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Certificado de conclusão e acesso vitalício</li>
           </ul>
@@ -892,6 +901,16 @@
             <li><span class="check"><svg viewBox="0 0 12 12"><path d="M1 6l3.5 3.5L11 2"/></svg></span>Tire dúvidas do seu caso com quem projeta e executa loteamentos</li>
           </ul>
           <a class="btn btn--ghost btn--block" href="https://wa.me/5563981034982?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20a%20Mentoria%20em%20Grupo" target="_blank" rel="noopener">Quero saber mais</a>
+        </div>
+      </div>
+
+      <div class="estudante vidro">
+        <span class="estudante-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l9-4 9 4-9 4z"/><path d="M7 10v5c2.8 2 7.2 2 10 0v-5M21 8v6"/></svg></span>
+        <div>
+          <span class="estudante-tag">Bônus para estudantes</span>
+          <h3>InfraWorks, Civil 3D e toda a Autodesk, de graça</h3>
+          <p>Está na graduação ou na pós? Assinando o curso, a gente te ajuda, passo a passo, a ativar a licença educacional gratuita da Autodesk: InfraWorks, Civil 3D, AutoCAD, Revit e os demais produtos. Você estuda no mesmo programa usado no curso sem pagar nada pelo software.</p>
+          <p class="estudante-obs">Licença oficial da Autodesk para estudantes e professores com vínculo comprovado, de uso educacional (não comercial), válida por 1 ano e renovável enquanto você estiver estudando.</p>
         </div>
       </div>
 
@@ -1178,6 +1197,13 @@
             <svg class="chev" viewBox="0 0 16 16"><path d="M8 1v14M1 8h14" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
           </button>
           <div class="faq-a-wrap"><div class="faq-a-inner"><p class="faq-a">Sim. O curso segue a ordem real de um loteamento, do primeiro contato com o cliente até a aprovação, e explica cada etapa a partir do zero. Você pode aplicar no seu primeiro projeto enquanto estuda.</p></div></div>
+        </div>
+        <div class="faq-item" data-open="false">
+          <button class="faq-q" aria-expanded="false">
+            Preciso comprar o InfraWorks ou o Civil 3D?
+            <svg class="chev" viewBox="0 0 16 16"><path d="M8 1v14M1 8h14" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+          </button>
+          <div class="faq-a-wrap"><div class="faq-a-inner"><p class="faq-a">Se você é estudante de graduação ou pós-graduação, não. Quem assina o curso recebe a nossa ajuda para ativar a licença educacional gratuita da Autodesk, que libera InfraWorks, Civil 3D e os demais produtos para uso educacional. Para uso profissional, em projetos pagos, é preciso a licença comercial da Autodesk.</p></div></div>
         </div>
         <div class="faq-item" data-open="false">
           <button class="faq-q" aria-expanded="false">
