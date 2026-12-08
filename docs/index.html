@@ -271,6 +271,8 @@
 
   /* ---------- método: 5 fases ---------- */
   .section-head{max-width:62ch;margin-bottom:clamp(36px,6vw,56px);}
+  .section-head--c{text-align:center;margin-inline:auto;max-width:860px;}
+  .section-head--c .head-sub{margin-inline:auto;}
   .section-head h2{font-size:clamp(2.3rem,4.6vw,3.6rem);margin-top:12px;line-height:1.02;}
   .phases{position:relative;display:flex;flex-direction:column;gap:14px;}
   .phases::before{content:"";position:absolute;left:27px;top:28px;bottom:28px;width:1px;
@@ -400,14 +402,45 @@
   .com-card h3{font-size:1.05rem;line-height:1.25;}
   .com-card p{font-size:0.92rem;color:var(--ink-dim);}
   /* ecossistema SINA e plataforma SINA Projetos */
-  .eco-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
-  @media (max-width:860px){.eco-grid{grid-template-columns:1fr;}}
-  .eco-card{padding:24px 22px;display:flex;flex-direction:column;gap:8px;}
-  .eco-num{font:600 .75rem/1 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--kicker);}
-  .eco-card h3{font-size:1.1rem;line-height:1.25;}
-  .eco-card p{font-size:0.92rem;color:var(--ink-dim);}
-  .eco-card--aqui{box-shadow:var(--lg-brilho),0 0 0 1.5px var(--kicker),var(--lg-sombra);}
-  .eco-card .eco-aqui{align-self:flex-start;font:600 11px/1 var(--body);padding:5px 10px;border-radius:980px;color:var(--bt-pri-ink);background:var(--bt-pri);}
+  /* cards do ecossistema: iguais aos do site da SINA */
+  .eco-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch;}
+  .eco-c{position:relative;display:flex;flex-direction:column;gap:10px;padding:30px 28px 28px;border-radius:28px;text-decoration:none;color:var(--ink);
+    background:var(--lg-bg);border:1px solid var(--lg-borda);box-shadow:var(--lg-brilho),var(--lg-sombra);
+    -webkit-backdrop-filter:var(--lg-blur);backdrop-filter:var(--lg-blur);transition:translate .35s,box-shadow .35s;}
+  .eco-c:hover{translate:0 -5px;box-shadow:var(--lg-brilho),0 0 0 .5px rgba(19,35,63,.12),0 28px 54px -24px rgba(19,35,63,.34);}
+  .eco-ic{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;flex:none;margin-bottom:8px;color:var(--accent);border:.5px solid color-mix(in srgb,var(--accent) 45%,transparent);}
+  .eco-ic svg{width:22px;height:22px;}
+  .eco-c em{font:500 10.5px/1.5 var(--body);font-style:normal;letter-spacing:.24em;text-transform:uppercase;color:var(--kicker);}
+  .eco-c > b{font-family:var(--serif);font-weight:400;font-size:32px;line-height:1.05;letter-spacing:-.01em;}
+  .eco-c > span{font-size:14.5px;line-height:1.6;color:var(--ink-dim);}
+  .eco-c ul{list-style:none;margin:8px 0 22px;padding:14px 0 0;display:flex;flex-direction:column;gap:9px;border-top:.5px solid color-mix(in srgb,var(--ink) 14%,transparent);}
+  .eco-c li{display:flex;gap:10px;align-items:baseline;font-size:13.5px;line-height:1.45;color:var(--ink);}
+  .eco-c li::before{content:"";flex:none;width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.45;translate:0 -2px;}
+  .eco-bt{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font:500 14px/1 var(--body);padding:13px 20px;border-radius:980px;
+    border:.5px solid color-mix(in srgb,currentColor 45%,transparent);transition:background .25s;}
+  .eco-bt i{font-style:normal;transition:translate .25s;}
+  .eco-c:hover .eco-bt{background:color-mix(in srgb,currentColor 7%,transparent);}
+  .eco-c:hover .eco-bt i{translate:3px 0;}
+  .eco-c.cur{color:#fff;border-color:rgba(255,255,255,.14);overflow:hidden;isolation:isolate;
+    background:radial-gradient(420px 260px at 100% 0%,rgba(143,179,230,.3),transparent 65%),linear-gradient(155deg,#1D4380,#0B1F3F);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 34px 70px -30px rgba(11,31,63,.75);}
+  .eco-c.cur > span{color:#C3CFE0;}
+  .eco-c.cur em{color:#8FB3E6;}
+  .eco-c.cur li{color:#E4ECF7;}
+  .eco-c.cur li:last-child{font-weight:600;color:#fff;}
+  .eco-c.cur li:last-child::before{background:#8FB3E6;opacity:1;box-shadow:0 0 0 3px rgba(143,179,230,.25);}
+  .eco-c.cur ul{border-top-color:rgba(255,255,255,.14);}
+  .eco-c.cur .eco-ic{color:#DCE7F7;border-color:rgba(255,255,255,.35);}
+  .eco-c.cur .eco-bt{background:linear-gradient(#E3EDFB,#B9D1F4);color:#102A55;border-color:transparent;font-weight:600;}
+  .eco-c.cur:hover .eco-bt{background:linear-gradient(#fff,#CFE0F8);}
+  .eco-sel{white-space:nowrap;position:absolute;top:28px;right:24px;font:600 10px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:980px;
+    color:#102A55;background:linear-gradient(#E3EDFB,#B9D1F4);box-shadow:0 6px 16px -6px rgba(143,179,230,.6);}
+  @media (max-width:1020px){.eco-grid{grid-template-columns:1fr;max-width:620px;margin:0 auto;}}
+  @media (max-width:560px){.eco-c{padding:26px 22px 22px;border-radius:24px;}.eco-c > b{font-size:29px;}.eco-sel{position:static;align-self:flex-start;margin-bottom:6px;}.eco-bt{align-self:stretch;justify-content:center;}}
+  @media (prefers-color-scheme: dark){
+    .eco-c:hover{box-shadow:var(--lg-brilho),0 28px 54px -24px rgba(0,0,0,.8);}
+    .eco-c.cur{background:radial-gradient(420px 260px at 100% 0%,rgba(143,179,230,.22),transparent 65%),linear-gradient(155deg,#25324A,#0E1117);border-color:rgba(255,255,255,.1);}
+  }
   .sp{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(24px,4vw,48px);align-items:center;margin-top:18px;padding:clamp(22px,4vw,40px);}
   @media (max-width:860px){.sp{grid-template-columns:1fr;}}
   .sp-marca{display:inline-flex;align-items:center;gap:10px;color:var(--ink);}
@@ -908,28 +941,37 @@
   <!-- SINA E SINA PROJETOS -->
   <section class="band" id="sina">
     <div class="wrap reveal">
-      <div class="section-head">
+      <div class="section-head section-head--c">
         <p class="eyebrow">Ecossistema SINA</p>
         <h2>Por trás do curso, uma empresa que <em>faz loteamento.</em></h2>
         <p class="head-sub">O Loteamento do Zero é da SINA Empreendimentos, que projeta, aprova e executa a infraestrutura de loteamentos, do levantamento do terreno ao registro das matrículas. Tudo o que você vê no curso é usado nos nossos próprios projetos.</p>
       </div>
       <div class="eco-grid">
-        <div class="eco-card eco-card--aqui vidro">
-          <span class="eco-num">01 · Aprender</span>
-          <h3>Loteamento do Zero</h3>
-          <p>O caminho do terreno bruto até o loteamento aprovado, ensinado por quem faz isso no dia a dia.</p>
-          <span class="eco-aqui">Você está aqui</span>
-        </div>
-        <div class="eco-card vidro">
-          <span class="eco-num">02 · Organizar</span>
-          <h3>SINA Projetos</h3>
-          <p>A plataforma onde o escritório organiza serviços, prazos de aprovação e arquivos, e o cliente acompanha tudo pelo celular.</p>
-        </div>
-        <div class="eco-card vidro">
-          <span class="eco-num">03 · Executar</span>
-          <h3>SINA Empreendimentos</h3>
-          <p>Topografia, projetos, aprovação nos órgãos e obra de infraestrutura com uma equipe só.</p>
-        </div>
+        <a class="eco-c cur" href="#preco">
+          <small class="eco-sel">Você está aqui</small>
+          <i class="eco-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8l9-4 9 4-9 4z"/><path d="M7 10v5c2.8 2 7.2 2 10 0v-5M21 8v6"/></svg></i>
+          <em>01 · Aprender</em>
+          <b>Loteamento do Zero</b>
+          <span>O caminho do primeiro contato até o loteamento aprovado, ensinado por quem faz isso no dia a dia.</span>
+          <ul><li>Comercial, viabilidade, projeto e aprovação</li><li>Com quem faz loteamento na prática</li><li>Comunidade que aprende junto</li></ul>
+          <strong class="eco-bt">Ver os planos <i aria-hidden="true">→</i></strong>
+        </a>
+        <a class="eco-c" href="https://sinaempreendimentos.com.br/plataforma.html" target="_blank" rel="noopener">
+          <i class="eco-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12.5" rx="2"/><path d="M8.5 20.5h7M12 16.5v4M7 12.5l3-3 2.5 2 4.5-4.5"/></svg></i>
+          <em>02 · Organizar</em>
+          <b>SINA Projetos</b>
+          <span>A plataforma para escritórios de engenharia: serviços, prazos de aprovação, arquivos e o cliente acompanhando pelo celular.</span>
+          <ul><li>Teste grátis com seus serviços reais</li><li>Nada para instalar</li><li>O cliente vê só o que você liberar</li></ul>
+          <strong class="eco-bt">Começar meu teste grátis <i aria-hidden="true">↗</i></strong>
+        </a>
+        <a class="eco-c" href="https://wa.me/5563981034982?text=Ol%C3%A1%21%20Gostaria%20de%20um%20or%C3%A7amento." target="_blank" rel="noopener">
+          <i class="eco-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6.5 9 3.5l6 3 6-3v14l-6 3-6-3-6 3z"/><path d="M9 3.5v14M15 6.5v14"/></svg></i>
+          <em>03 · Executar</em>
+          <b>SINA Empreendimentos</b>
+          <span>Projeto, aprovação e obra de infraestrutura com uma equipe só, do levantamento do terreno ao registro das matrículas.</span>
+          <ul><li>Topografia, projetos e obra</li><li>Aprovação nos órgãos</li><li>Orçamento sem compromisso</li></ul>
+          <strong class="eco-bt">Pedir orçamento <i aria-hidden="true">↗</i></strong>
+        </a>
       </div>
 
       <div class="sp vidro">
